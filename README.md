@@ -1,2 +1,2 @@
-# letters-to-madhi-public
-Public testimonial website frontend. Submitted letters and invitations are stored privately.
+# Letters to Madhi
+Public static website build. No testimonials or private records are stored in this repository.
